@@ -1,31 +1,35 @@
 import './styles/main.css'
+import bandaRioSali from '../assets/banda-rio-sali.png'
+import lulesLogo from '../assets/lules.webp'
+import tafiViejoLogo from '../assets/tafi-viejo.png'
+import aguilaresLogo from '../assets/aguilares.avif'
 
 const municipalities = [
   {
     id: 'banda-rio-sali',
     name: 'Banda del Rio Sali',
-    logo: '/assets/banda-rio-sali.png',
+    logo: bandaRioSali,
     color: '#24aa91',
     accentClass: 'accent-green'
   },
   {
     id: 'lules',
     name: 'San Isidro de Lules',
-    logo: '/assets/lules.webp',
+    logo: lulesLogo,
     color: '#df4a99',
     accentClass: 'accent-pink'
   },
   {
     id: 'tafi-viejo',
     name: 'Tafi Viejo',
-    logo: '/assets/tafi-viejo.png',
+    logo: tafiViejoLogo,
     color: '#2ca9dc',
     accentClass: 'accent-blue'
   },
   {
     id: 'aguilares',
     name: 'Aguilares',
-    logo: '/assets/aguilares.avif',
+    logo: aguilaresLogo,
     color: '#f3c43f',
     accentClass: 'accent-gold'
   }
