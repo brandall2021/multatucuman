@@ -16,9 +16,16 @@
     >
     <meta property="og:url" content="https://multastucuman.com.ar/">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230d1d2b'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='900' fill='white' text-anchor='middle'>MT</text></svg>">
   </head>
   <body>
+    <div class="animated-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Ir al inicio">
         <span class="brand-mark">MT</span>
@@ -71,7 +78,7 @@
 
         <div class="municipality-grid">
           <article class="municipality-card accent-green">
-            <div class="logo-frame compact">
+            <div class="logo-frame">
               <img src="assets/banda-rio-sali.png" alt="Logo Municipalidad Banda del Rio Sali">
             </div>
             <div class="municipality-copy">
@@ -81,7 +88,7 @@
           </article>
 
           <article class="municipality-card accent-pink">
-            <div class="logo-frame tall">
+            <div class="logo-frame">
               <img src="assets/lules.webp" alt="Logo Municipalidad de San Isidro de Lules">
             </div>
             <div class="municipality-copy">
@@ -91,7 +98,7 @@
           </article>
 
           <article class="municipality-card accent-blue">
-            <div class="logo-frame wide">
+            <div class="logo-frame">
               <img src="assets/tafi-viejo.png" alt="Logo Municipalidad de Tafi Viejo">
             </div>
             <div class="municipality-copy">
@@ -101,7 +108,7 @@
           </article>
 
           <article class="municipality-card accent-gold">
-            <div class="logo-frame wide">
+            <div class="logo-frame">
               <img src="assets/aguilares.avif" alt="Logo Municipalidad de Aguilares">
             </div>
             <div class="municipality-copy">
@@ -117,5 +124,7 @@
       <span>multastucuman.com.ar</span>
       <span>Futura experiencia digital para municipios asociados.</span>
     </footer>
+
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
